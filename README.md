@@ -35,7 +35,7 @@ The project resulted in a dynamic Excel dashboard that provided clear and action
 
 ### **5. Files in this Repository**
 
-* `Capstone_Project_Excel.xlsx`: The source Excel file with all the data and dashboards.
+* `Capstone Project-Excel.xlsx`: The source Excel file with all the data and dashboards.
 
 ---
 
